@@ -11,10 +11,10 @@ function GeradorCracha() {
             <div className={styles.formulario}>
                 <h2>Configurações</h2>
 
-                <label>Nome:</label>
+                <label>Nome do Visitante:</label>
                 <input type="text" value={nome} onChange={(e) => setNome(e.target.value)} />
 
-                <label>Cargo:</label>
+                <label>Cargo/Empresa:</label>
                 <input type="text" value={cargo} onChange={(e) => setCargo(e.target.value)} />
 
                 <button
